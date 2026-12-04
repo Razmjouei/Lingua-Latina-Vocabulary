@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lingua Latīna</title>
-<meta name="app-version" content="6c117307d1">
+<meta name="app-version" content="87b1205687">
 <meta name="theme-color" content="#8a3b2e">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -370,7 +370,7 @@ const PT={pp:'Prōnōmina persōnālia',pd:'Prōnōmina dēmōnstrātīva',pos:'
 const TT={v:'VERBVM',n:'NOMINA SVBSTANTIVVM',adj:'NOMINA ADIECTIVVM',num:'NOMINA NVMERALIA',...PT};
 const ADV=[['pos','pos.'],['comp','comp.'],['sup','sup.']];
 const PAR={n:{c:leaves(SP)},adj:{c:leaves(SP,G3),tabs:[['positīvus','adj'],['comparātīvus','adj2'],['superlātīvus','adj3']],adv:1},num:{c:leaves(SP,G3),tabs:[['Cardinālia','num'],['Ōrdinālia','num2'],['Distribūtiva','num3']]},pp:{c:leaves([['1','persōna prīma'],['2','persōna secunda'],['3','persōna tertia']],G3)},pd:{c:leaves(SP,G3)},pos:{c:leaves(SP,P3,G3),split:1},pi:{c:leaves(SP,G3)},pr:{c:leaves(SP,G3)},px:{c:leaves(SP,G3)}};
-const GRP={n:'Dēclīnātiō :',adj:'Dēclīnātiō :'};
+const GRP={n:'Dēclīnātiō :',adj:'Dēclīnātiō :',v:'Coniugātiōnēs :'};
 const tidOf=(t,pt)=>(t==='v'||t==='n'||t==='adj'||t==='num')?t:(t==='pron'&&PT[pt]?pt:null);
 function grid(id,cs,drop){
   const H=cs.map(c=>c.h.slice(drop)),L=H[0].length;let hd='';
